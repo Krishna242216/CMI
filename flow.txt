@@ -1,0 +1,13 @@
+File.ReadTextFromFile.ReadText File: $'''C:\\Users\\MM3815\\Cox Communications\\Cox Media Contracted Support Team - Automation\\AIQ\\AIQ_Report_link\\Document-CX-824.docx''' Encoding: File.TextFileEncoding.UTF8 Content=> FileContents
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateOnly CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''M/01/yyyy''' Result=> FormattedDateTime
+WebAutomation.LaunchEdge.LaunchEdge Url: FileContents WindowState: WebAutomation.BrowserWindowState.Normal ClearCache: False ClearCookies: False WaitForPageToLoadTimeout: 60 Timeout: 60 PiPUserDataFolderMode: WebAutomation.PiPUserDataFolderModeEnum.AutomaticProfile TargetDesktop: $'''{\"DisplayName\":\"Local computer\",\"Route\":{\"ServerType\":\"Local\",\"ServerAddress\":\"\"},\"DesktopType\":\"local\"}''' BrowserInstance=> Browser
+WAIT 3
+WebAutomation.CloseWebBrowser BrowserInstance: Browser
+Folder.GetFiles Folder: $'''C:\\Users\\MM3815\\Downloads''' FileFilter: $'''*.zip''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    Compression.UnzipFiles ArchivePath: CurrentItem DestinationFolder: $'''C:\\Users\\MM3815\\Documents\\unzipped content'''
+    Folder.GetFiles Folder: $'''C:\\Users\\MM3815\\Documents\\unzipped content''' FileFilter: $'''*.*''' IncludeSubfolders: False FailOnAccessDenied: False SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> UnzippedExcelFiles
+    Scripting.RunPowershellScript.RunPowershellScript Script: $'''& \"C:\\Users\\MM3815\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe\" \"C:\\Users\\MM3815\\Desktop\\automation.py\"''' ScriptOutput=> PowershellOutput
+    File.Delete Files: Files
+END

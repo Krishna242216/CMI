@@ -1,0 +1,476 @@
+
+🟢 Script triggered at 2025-06-30 15:00:37.412300
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5074 rows from Table 1.csv
+✅ Master file loaded with 9744 remaining rows after filtering 06/01/2025
+📊 Final merged rows: 14818 | New rows: 5074
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-06-30 15:01:25.078444
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5076 rows from Table 1.csv
+✅ Master file loaded with 9744 remaining rows after filtering 06/01/2025
+📊 Final merged rows: 14820 | New rows: 5076
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-07-01 15:00:39.437542
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5076 rows from Table 1.csv
+✅ Master file loaded with 14820 remaining rows after filtering 07/01/2025
+📊 Final merged rows: 19896 | New rows: 5076
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-07-28 17:15:05.505053
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5076 rows from Table 1.csv
+
+🟢 Script triggered at 2025-08-07 19:23:06.224058
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+❌ Error reading master file: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+📊 Final merged rows: 5069 | New rows: 5069
+❌ Error writing to master file: No module named 'openpyxl'
+
+🟢 Script triggered at 2025-08-07 19:23:38.446856
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-07 20:01:04.003408
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+❌ Error writing to master file: [Errno 13] Permission denied: 'C:\\Users\\MM3815\\Documents\\AIQ_Dump.xlsx'
+📁 Backup written to C:\Users\MM3815\Documents\debug.xlsx
+
+🟢 Script triggered at 2025-08-08 15:29:50.027837
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-11 14:56:59.562173
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-12 19:27:37.091360
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+❌ Error writing to master file: [Errno 13] Permission denied: 'C:\\Users\\MM3815\\Documents\\AIQ_Dump.xlsx'
+📁 Backup written to C:\Users\MM3815\Documents\debug.xlsx
+
+🟢 Script triggered at 2025-08-13 16:49:10.847255
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-14 16:44:55.372565
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-16 00:12:42.671476
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-18 22:31:05.294379
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-18 22:35:26.977323
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-19 15:21:24.353595
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-19 16:43:17.608451
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-20 15:27:54.831725
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 5069 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 38253 | New rows: 5069
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-21 15:02:43.735344
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3623 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36807 | New rows: 3623
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-22 15:37:05.887250
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3682 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36866 | New rows: 3682
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-25 15:34:10.377338
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3729 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36913 | New rows: 3729
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-26 15:20:26.248209
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3745 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36929 | New rows: 3745
+❌ Error writing to master file: [Errno 13] Permission denied: 'C:\\Users\\MM3815\\Documents\\AIQ_Dump.xlsx'
+📁 Backup written to C:\Users\MM3815\Documents\debug.xlsx
+
+🟢 Script triggered at 2025-08-26 15:45:15.388836
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3745 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36929 | New rows: 3745
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-26 22:18:36.092752
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3745 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36929 | New rows: 3745
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-27 15:08:51.582705
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3787 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 36971 | New rows: 3787
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-28 15:08:58.431781
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3842 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 37026 | New rows: 3842
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-08-29 22:07:20.346532
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3870 rows from Table 1.csv
+✅ Master file loaded with 33184 remaining rows after filtering 08/01/2025
+📊 Final merged rows: 37054 | New rows: 3870
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-02 15:38:09.967970
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 23 rows from Table 1.csv
+✅ Master file loaded with 37054 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 37077 | New rows: 23
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-02 20:17:20.499120
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 2532 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 39639 | New rows: 2532
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-03 14:47:49.762271
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 2669 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 39776 | New rows: 2669
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-05 19:32:25.363261
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3048 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 40155 | New rows: 3048
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-08 15:39:27.889526
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3198 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 40305 | New rows: 3198
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-08 21:47:27.505237
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3198 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 40305 | New rows: 3198
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-10 15:01:09.973937
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3306 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 40413 | New rows: 3306
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-15 15:28:31.296375
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3615 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 40722 | New rows: 3615
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-22 23:49:47.323519
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3945 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 41052 | New rows: 3945
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-23 18:29:40.169811
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3951 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 41058 | New rows: 3951
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-29 18:37:22.995004
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 4159 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 41266 | New rows: 4159
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-29 18:39:40.134671
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 4159 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 41266 | New rows: 4159
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-09-29 18:41:23.199893
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 4159 rows from Table 1.csv
+✅ Master file loaded with 37107 remaining rows after filtering 09/01/2025
+📊 Final merged rows: 41266 | New rows: 4159
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-06 15:47:59.697385
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 2963 rows from Table 1.csv
+✅ Master file loaded with 41266 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 44229 | New rows: 2963
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-08 15:32:34.779533
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3120 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 44391 | New rows: 3120
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-13 22:47:54.696714
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3485 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 44756 | New rows: 3485
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-13 22:49:52.292141
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3485 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 44756 | New rows: 3485
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-20 19:29:48.728758
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3787 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 45058 | New rows: 3787
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-21 20:01:12.734143
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3805 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 45076 | New rows: 3805
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-22 17:44:24.733513
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3887 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 45158 | New rows: 3887
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-27 21:58:34.141538
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 4051 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 45322 | New rows: 4051
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-31 21:23:38.530041
+📁 Found 18 file(s) in unzipped folder
+✅ Loaded 10000 rows from all_aggregated.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 51271 | New rows: 10000
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-31 22:24:40.383645
+📁 Found 18 file(s) in unzipped folder
+✅ Loaded 10000 rows from all_aggregated.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 51271 | New rows: 10000
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-31 22:49:13.699906
+📁 Found 18 file(s) in unzipped folder
+✅ Loaded 10000 rows from all_aggregated.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 51271 | New rows: 10000
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-10-31 23:04:47.623624
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 4207 rows from Table 1.csv
+✅ Master file loaded with 41271 remaining rows after filtering 10/01/2025
+📊 Final merged rows: 45478 | New rows: 4207
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-03 21:57:50.185181
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 2587 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 48065 | New rows: 2587
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-06 16:10:42.810167
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3032 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 48510 | New rows: 3032
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-12 15:51:33.206642
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3380 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 48858 | New rows: 3380
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-12 15:53:23.374783
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3380 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 48858 | New rows: 3380
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-12 22:29:27.392045
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3380 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 48858 | New rows: 3380
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-17 16:03:01.071601
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3820 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 49298 | New rows: 3820
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-18 16:13:13.258787
+📁 Found 1 file(s) in unzipped folder
+✅ Loaded 3838 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 49316 | New rows: 3838
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-18 20:09:33.726881
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 1 rows from Info.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 45479 | New rows: 1
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-18 20:11:11.798820
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 1 rows from Info.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 45479 | New rows: 1
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-18 20:12:54.953683
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 1 rows from Info.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 45479 | New rows: 1
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-20 19:49:50.578385
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 1 rows from Info.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 45479 | New rows: 1
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-20 19:53:39.371984
+📁 Found 2 file(s) in unzipped folder
+❌ No .csv file found in unzipped folder
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 45478 | New rows: 0
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-20 20:02:50.202485
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 1 rows from Info.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 45479 | New rows: 1
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-20 20:06:42.733699
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 3954 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 49432 | New rows: 3954
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-24 22:00:51.267376
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 4154 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 49632 | New rows: 4154
+✅ Successfully wrote to master file
+
+🟢 Script triggered at 2025-11-30 20:55:33.743063
+📁 Found 2 file(s) in unzipped folder
+✅ Loaded 4390 rows from Table 1.csv
+✅ Master file loaded with 45478 remaining rows after filtering 11/01/2025
+📊 Final merged rows: 49868 | New rows: 4390
+✅ Successfully wrote to master file
